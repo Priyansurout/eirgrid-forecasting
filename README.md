@@ -1,6 +1,4 @@
 
-
-```markdown
 # ⚡ EirGrid Electricity Demand Forecaster (PatchTST)
 
 This project implements a **Time Series Transformer (PatchTST)** to forecast electricity demand for the Irish Power Grid (EirGrid). It is trained from scratch using PyTorch and the Hugging Face Transformers library.
